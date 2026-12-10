@@ -30,7 +30,7 @@
     "php": "^7.0|^8.0"
   },
   "require-dev": {
-    "roots/wordpress": "^7.1",
+    "roots/wordpress": "^7.2",
     "laravel/pint": "^1.20"
   },
   "config": {

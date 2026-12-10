@@ -2,7 +2,7 @@
 Contributors: hofmannsven, flymke
 Tags: highlight, color, status, tag, featured
 Requires at least: 4.1
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.0
 Stable tag: 2.2.6
 License: GPLv2 or later
@@ -33,7 +33,7 @@ Try out the features of Mark Posts on the [WordPress playground](https://playgro
 Using the latest version of WordPress and PHP is highly recommended.
 
 * WordPress 4.1 or newer
-* PHP 7.4 or newer (tested up to PHP 8.2)
+* PHP 7.4 or newer (tested up to PHP 8.5)
 
 = Using WP-CLI =
 1. Install and activate: `wp plugin install mark-posts --activate`
