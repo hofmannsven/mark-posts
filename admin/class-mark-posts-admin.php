@@ -339,6 +339,11 @@ class Mark_Posts_Admin
             return;
         }
 
+        // Skip revisions.
+        if (wp_is_post_revision($post_id)) {
+            return;
+        }
+
         // Check the user's permissions.
         $type = sanitize_text_field($_POST['post_type']) === 'page' ? 'page' : 'post';
         if (! current_user_can('edit_'.$type, $post_id)) {
@@ -353,8 +358,8 @@ class Mark_Posts_Admin
         // Update the meta field.
         update_post_meta($post_id, 'mark_posts_term_id', $mydata);
 
-        // Update taxonomy count
-        wp_update_term_count_now([$mydata], 'marker');
+        // Update object terms.
+        wp_set_object_terms($post_id, $mydata, 'marker');
 
         // Clear transient dashboard stats
         delete_transient('marker_posts_stats');
